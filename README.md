@@ -73,3 +73,6 @@ If you like this project, please give it a ⭐ on GitHub.
 ---
 
 **CineWave — Discover. Select. Book. Enjoy. 🎬**
+
+
+Frontend view: http://127.0.0.1:5500/index.html
